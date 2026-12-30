@@ -1,0 +1,78 @@
+### Задание 1: районы K...a без пробелов
++-----------+
+| district  |
++-----------+
+| Kaduna    |
+| Kalmykia  |
+| Kanagawa  |
+| Karnataka |
+| Kerala    |
+| Kitaa     |
+| Kütahya   |
++-----------+
+
+### Задание 2: платежи 15-18 июня 2005 включительно, amount > 10
++------------+-------------+----------+-----------+--------+---------------------+
+| payment_id | customer_id | staff_id | rental_id | amount | payment_date        |
++------------+-------------+----------+-----------+--------+---------------------+
+|        908 |          33 |        1 |      1301 |  10.99 | 2005-06-15 09:46:33 |
+|      14620 |         544 |        2 |      1434 |  10.99 | 2005-06-15 18:30:46 |
+|      13892 |         516 |        1 |      1718 |  10.99 | 2005-06-16 14:52:02 |
+|      15313 |         572 |        2 |      1889 |  10.99 | 2005-06-17 04:05:12 |
+|       7017 |         260 |        1 |      2091 |  10.99 | 2005-06-17 18:09:04 |
+|       8272 |         305 |        1 |      2166 |  11.99 | 2005-06-17 23:51:21 |
+|      12888 |         477 |        1 |      2306 |  10.99 | 2005-06-18 08:33:23 |
++------------+-------------+----------+-----------+--------+---------------------+
+
+### Задание 3: последние пять аренд
++-----------+---------------------+--------------+-------------+-------------+----------+
+| rental_id | rental_date         | inventory_id | customer_id | return_date | staff_id |
++-----------+---------------------+--------------+-------------+-------------+----------+
+|     11739 | 2006-02-14 15:16:03 |         4568 |         373 | NULL        |        2 |
+|     14616 | 2006-02-14 15:16:03 |         4537 |         532 | NULL        |        1 |
+|     11676 | 2006-02-14 15:16:03 |         4496 |         216 | NULL        |        2 |
+|     15966 | 2006-02-14 15:16:03 |         4472 |         374 | NULL        |        1 |
+|     13486 | 2006-02-14 15:16:03 |         4460 |         274 | NULL        |        1 |
++-----------+---------------------+--------------+-------------+-------------+----------+
+
+### Задание 4: активные Kelly/Willie
++-------------+----------+------------+-----------+-----------------------------------+------------+--------+---------------------+---------------------+
+| customer_id | store_id | first_name | last_name | email                             | address_id | active | create_date         | last_update         |
++-------------+----------+------------+-----------+-----------------------------------+------------+--------+---------------------+---------------------+
+|          67 |        1 | keppy      | torres    | KELLY.TORRES@sakilacustomer.org   |         71 |      1 | 2006-02-14 22:04:36 | 2006-02-15 04:57:20 |
+|         219 |        2 | wippie     | howell    | WILLIE.HOWELL@sakilacustomer.org  |        223 |      1 | 2006-02-14 22:04:36 | 2006-02-15 04:57:20 |
+|         359 |        2 | wippie     | markham   | WILLIE.MARKHAM@sakilacustomer.org |        364 |      1 | 2006-02-14 22:04:37 | 2006-02-15 04:57:20 |
+|         546 |        1 | keppy      | knott     | KELLY.KNOTT@sakilacustomer.org    |        552 |      1 | 2006-02-14 22:04:37 | 2006-02-15 04:57:20 |
++-------------+----------+------------+-----------+-----------------------------------+------------+--------+---------------------+---------------------+
+
+### Задание 5*: email split (первые 10 строк для примера)
++------------------+--------------------+
+| email_local_part | email_domain       |
++------------------+--------------------+
+| MARY.SMITH       | sakilacustomer.org |
+| PATRICIA.JOHNSON | sakilacustomer.org |
+| LINDA.WILLIAMS   | sakilacustomer.org |
+| BARBARA.JONES    | sakilacustomer.org |
+| ELIZABETH.BROWN  | sakilacustomer.org |
+| JENNIFER.DAVIS   | sakilacustomer.org |
+| MARIA.MILLER     | sakilacustomer.org |
+| SUSAN.WILSON     | sakilacustomer.org |
+| MARGARET.MOORE   | sakilacustomer.org |
+| DOROTHY.TAYLOR   | sakilacustomer.org |
++------------------+--------------------+
+
+### Задание 6*: normalized email split (первые 10 строк для примера)
++------------------+--------------------+
+| email_local_part | email_domain       |
++------------------+--------------------+
+| Mary.smith       | Sakilacustomer.org |
+| Patricia.johnson | Sakilacustomer.org |
+| Linda.williams   | Sakilacustomer.org |
+| Barbara.jones    | Sakilacustomer.org |
+| Elizabeth.brown  | Sakilacustomer.org |
+| Jennifer.davis   | Sakilacustomer.org |
+| Maria.miller     | Sakilacustomer.org |
+| Susan.wilson     | Sakilacustomer.org |
+| Margaret.moore   | Sakilacustomer.org |
+| Dorothy.taylor   | Sakilacustomer.org |
++------------------+--------------------+

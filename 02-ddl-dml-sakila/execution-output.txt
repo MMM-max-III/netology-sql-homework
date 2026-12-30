@@ -1,0 +1,53 @@
+$ CREATE USER sys_temp
+
+$ SELECT user, host FROM mysql.user;
+User	Host
+PUBLIC	
+mariadb.sys	localhost
+root	127.0.0.1
+root	::1
+root	desktop-b583g3j
+root	localhost
+sys_temp	127.0.0.1
+sys_temp	localhost
+
+$ GRANT ALL PRIVILEGES
+
+$ SHOW GRANTS FOR sys_temp@localhost
+Grants for sys_temp@localhost
+GRANT ALL PRIVILEGES ON *.* TO `sys_temp`@`localhost` IDENTIFIED BY PASSWORD '*2470C0C06DEE42FD1618BB99005ADCA2EC9D1E19' WITH GRANT OPTION
+
+$ ALTER USER sys_temp IDENTIFIED VIA mysql_native_password
+User	Host	plugin
+sys_temp	localhost	mysql_native_password
+sys_temp	127.0.0.1	mysql_native_password
+
+$ test connection as sys_temp
+CURRENT_USER()
+sys_temp@localhost
+
+$ SHOW TABLES FROM sakila
+Tables_in_sakila
+actor
+actor_info
+address
+category
+city
+country
+customer
+customer_list
+film
+film_actor
+film_category
+film_list
+film_text
+inventory
+language
+nicer_but_slower_film_list
+payment
+rental
+sales_by_film_category
+sales_by_store
+staff
+staff_list
+store
